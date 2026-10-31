@@ -92,4 +92,4 @@ you want a clean slate. Without the ruleset the game simply starts normally.
 
 ## Next step
 
-→ [Activation and licence](Activation.md)
+→ [Activation and licence](Activation)

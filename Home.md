@@ -13,7 +13,7 @@ submission) keep working.
 | Game version | osu!lazer **2026.1005.0** |
 | System | Windows 10 / 11, 64-bit |
 | You need | the installer and your licence key (`UNIA1.…`) |
-| Help | [Troubleshooting](Troubleshooting.md) · [FAQ](FAQ.md) |
+| Help | [Troubleshooting](Troubleshooting) · [FAQ](FAQ) |
 
 ## Quick start
 
@@ -30,12 +30,12 @@ Unia is active immediately — no restart. Your licence and expiry appear at the
 
 | Page | What is in it |
 | --- | --- |
-| [Installation](Installation.md) | Installer, manual install, updating, uninstall |
-| [Activation and licence](Activation.md) | First launch, where the key is stored, expiry, renewal |
-| [Features](Features.md) | What every option does, and what is not included |
-| [Troubleshooting](Troubleshooting.md) | Every error message and its fix |
-| [FAQ](FAQ.md) | Bans, refunds, machine binding, game updates |
+| [Installation](Installation) | Installer, manual install, updating, uninstall |
+| [Activation and licence](Activation) | First launch, where the key is stored, expiry, renewal |
+| [Features](Features) | What every option does, and what is not included |
+| [Troubleshooting](Troubleshooting) | Every error message and its fix |
+| [FAQ](FAQ) | Bans, refunds, machine binding, game updates |
 | [中文](首页) | 中文版 Wiki |
 
 > Unia is not affiliated with, endorsed by, or supported by ppy Pty Ltd or the osu! project.
-> Using it is likely to breach the osu! Terms of Service — see the [FAQ](FAQ.md#can-i-get-banned).
+> Using it is likely to breach the osu! Terms of Service — see the [FAQ](FAQ#can-i-get-banned).

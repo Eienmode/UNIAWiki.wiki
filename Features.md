@@ -77,4 +77,4 @@ difference.
 
 ## Next step
 
-→ [Troubleshooting](Troubleshooting.md)
+→ [Troubleshooting](Troubleshooting)

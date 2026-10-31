@@ -1,11 +1,11 @@
 **Unia — Commercial**
 
-- [Home](Home.md)
-- [Installation](Installation.md)
-- [Activation and licence](Activation.md)
-- [Features](Features.md)
-- [Troubleshooting](Troubleshooting.md)
-- [FAQ](FAQ.md)
+- [Home](Home)
+- [Installation](Installation)
+- [Activation and licence](Activation)
+- [Features](Features)
+- [Troubleshooting](Troubleshooting)
+- [FAQ](FAQ)
 
 **中文**
 

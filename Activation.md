@@ -77,4 +77,4 @@ Any of these leaves the game fully playable; Unia is simply inactive.
 
 ## Next step
 
-→ [Features](Features.md)
+→ [Features](Features)

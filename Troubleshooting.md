@@ -21,7 +21,7 @@
 
 ## A key is rejected
 
-See the table in [Activation and licence](Activation.md#if-a-key-is-rejected). The exact reason is
+See the table in [Activation and licence](Activation#if-a-key-is-rejected). The exact reason is
 shown in red in the window and written to `runtime.log`.
 
 ## The installer says osu! is running
@@ -71,4 +71,4 @@ When asking for support, send:
 
 ## Next step
 
-→ [FAQ](FAQ.md)
+→ [FAQ](FAQ)
