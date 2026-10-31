@@ -1,5 +1,3 @@
-# Features
-
 **English** | [中文](功能)
 
 Everything is configured in **Settings → Unia**. The section starts with your licence line and the

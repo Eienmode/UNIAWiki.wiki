@@ -1,5 +1,3 @@
-# Troubleshooting
-
 **English** | [中文](疑难解答)
 
 ## Unia does not appear in Settings

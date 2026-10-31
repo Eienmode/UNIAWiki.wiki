@@ -1,5 +1,3 @@
-# Activation and licence
-
 **English** | [中文](激活与授权)
 
 The commercial client needs a key. Without one it installs nothing: the game runs exactly like

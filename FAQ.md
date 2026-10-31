@@ -1,5 +1,3 @@
-# FAQ
-
 **English** | [中文](常见问题)
 
 ## Can I get banned?

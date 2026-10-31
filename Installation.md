@@ -1,5 +1,3 @@
-# Installation
-
 **English** | [中文](安装)
 
 ## Before you start
