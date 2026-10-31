@@ -2,7 +2,7 @@
 
 # Unia — Commercial Client Wiki
 
-**English** | [中文](首页.md)
+**English** | [中文](首页)
 
 Unia is a runtime-injection client for **osu!lazer**. It installs as a user ruleset, so **no game
 file is modified** and realtime online features (spectator, multiplayer, notifications, score
@@ -35,7 +35,7 @@ Unia is active immediately — no restart. Your licence and expiry appear at the
 | [Features](Features.md) | What every option does, and what is not included |
 | [Troubleshooting](Troubleshooting.md) | Every error message and its fix |
 | [FAQ](FAQ.md) | Bans, refunds, machine binding, game updates |
-| [中文](首页.md) | 中文版 Wiki |
+| [中文](首页) | 中文版 Wiki |
 
 > Unia is not affiliated with, endorsed by, or supported by ppy Pty Ltd or the osu! project.
 > Using it is likely to breach the osu! Terms of Service — see the [FAQ](FAQ.md#can-i-get-banned).
