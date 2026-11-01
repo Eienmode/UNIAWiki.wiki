@@ -10,11 +10,6 @@ banned, with scores removed. That risk is yours, and there is no refund for bans
 Yes. The client's mod acronym is removed before the score is sent, so osu!web accepts submissions
 the same way it accepts a normal play.
 
-## Do I need to be online?
-
-For activation and play, no. Keys are verified offline. The game's online features still need the
-internet, as usual.
-
 ## Can I use one key on several PCs?
 
 An unbound key works on any PC. A machine-bound key works only on the PC whose machine ID is in the
