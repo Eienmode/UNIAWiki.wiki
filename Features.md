@@ -37,7 +37,7 @@ score still counts Hidden and Flashlight exactly as osu! would.
 
 | option | what it does |
 | --- | --- |
-| **Fake name mod / Fake name** | Shows a different username for your own account. |
+| **Fake name mod / Fake name** | Shows a different username on the toolbar and your profile tab for your own account. |
 | **Fake rank mod / Fake rank** | Shows a different global rank on your profile and statistics. |
 | **Fake pp mod / Fake pp** | Shows a different performance-point count on your profile and statistics. |
 | **Fake country rank mod / Fake country rank** | Shows a different country rank on your profile and statistics. |
