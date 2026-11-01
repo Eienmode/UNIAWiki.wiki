@@ -32,7 +32,7 @@ Unia is active immediately — no restart. Your licence and expiry appear at the
 | --- | --- |
 | [Installation](Installation) | Installer, manual install, updating, uninstall |
 | [Activation and licence](Activation) | First launch, where the key is stored, expiry, renewal |
-| [Features](Features) | What every option does, and what is not included |
+| [Features](Features) | What every option does |
 | [Troubleshooting](Troubleshooting) | Every error message and its fix |
 | [FAQ](FAQ) | Bans, refunds, machine binding, game updates |
 | [中文](首页) | 中文版 Wiki |

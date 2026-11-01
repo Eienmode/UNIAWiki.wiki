@@ -61,17 +61,6 @@ to see the real value again.
 | Expiry warnings | Notifications at 30 and 5 minutes before the key runs out. |
 | Real-time expiry | The client disables itself when the key expires; a map in progress is allowed to finish. |
 
-## Not included in the commercial client
-
-The original client exposed a longer option list. Several of those options are not implemented by
-the lazer driver, so they are not sold and do not appear in the commercial build:
-
-- primary / secondary key selection, key-swap threshold
-- double delay, timing offset, extra offset
-- hit-radius scalar, miss radius
-- key-up delays, slider and spinner jitter, consecutive-spinner hold
-- Bongo Cat compatibility, free osu!direct, extra skin set
-
 ## Suggested starting point
 
 - **Relax**: on.
