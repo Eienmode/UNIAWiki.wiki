@@ -41,14 +41,16 @@ score still counts Hidden and Flashlight exactly as osu! would.
 | **Fake rank mod / Fake rank** | Shows a different global rank on your profile and statistics. |
 | **Fake pp mod / Fake pp** | Shows a different performance-point count on your profile and statistics. |
 | **Fake country rank mod / Fake country rank** | Shows a different country rank on your profile and statistics. |
+| **Fake medals mod / Fake medals** | Shows a different medal count on your profile. |
+| **Fake playtime mod / Fake playtime (hours)** | Shows a different total playtime on your profile. |
 | **Show in-game notifications** | Turns Unia's status toasts on or off. Failures are always shown. |
 | **Unia Discord RPC** | Uses Unia's Discord Rich Presence application instead of the game's. |
 | **Show stock osu! Discord RPC** | Keeps the normal osu! presence visible to other players. |
 
-All four fake options (name, global rank, pp and country rank) only change what your own
-client displays. They are applied to your own account only - other players' profiles are
-never changed - and nothing is sent to the server. Turn the matching switch off to see the
-real value again.
+All six fake options (name, global rank, pp, country rank, medals and playtime) only change
+what your own client displays. They are applied to your own account only - other players'
+profiles are never changed - and nothing is sent to the server. Turn the matching switch off
+to see the real value again.
 
 ## Licence
 
