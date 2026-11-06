@@ -10,8 +10,8 @@ renew button; the rest are the gameplay options.
 | option | what it does | notes |
 | --- | --- | --- |
 | **Relax (auto click)** | Clicks every hit circle for you, following the beatmap's own hit windows. Alternates mouse buttons and holds sliders and spinners. | On by default. Turn it off to play normally with only the other helpers. |
-| **Save me** | If a note is about to be missed, it is hit for you before it can become a miss. Your cursor is not moved. | Needs the cursor to be within the configured drift distance. |
-| **Save me max teleport (px)** | Maximum cursor drift from the note that Save Me still rescues. | Default 30 px. Raise it (e.g. 1000) for more rescues. |
+| **Save me** | If a note is about to be missed, the cursor is moved onto it and the note is hit. | Needs the cursor to be within the configured teleport distance. |
+| **Save me max teleport (px)** | Maximum distance Save Me may move the cursor. | Default 30 px. Raise it (e.g. 1000) for more rescues. |
 | **Human hit timing** | Adds a realistic timing error to every press instead of hitting exactly on time. | Recomputed per map and per pattern, so the unstable rate looks human. |
 | **Hit timing spread (ms)** | Size of that timing error (osu! UR ≈ 10 × this value). | Default 17. Lower = tighter UR; higher = looser and more “human”. |
 | **Only click inside the circle** | Waits until the cursor is inside the circle before clicking. | Prevents clicks on the edge, which look unnatural in replays. |
