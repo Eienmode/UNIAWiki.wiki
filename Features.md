@@ -43,6 +43,7 @@ score still counts Hidden and Flashlight exactly as osu! would.
 | **Fake country rank mod / Fake country rank** | Shows a different country rank on your profile and statistics. |
 | **Fake medals mod / Fake medals** | Shows a different medal count on your profile. |
 | **Fake playtime mod / Fake playtime (hours)** | Shows a different total playtime on your profile. |
+| **Guest mask (UI only)** | Shows you as Guest locally — hides your name, country, avatar, stats and medals. The server still sees your account and scores. |
 | **Show in-game notifications** | Turns Unia's status toasts on or off. Failures are always shown. |
 | **Unia Discord RPC** | Uses Unia's Discord Rich Presence application instead of the game's. |
 | **Show stock osu! Discord RPC** | Keeps the normal osu! presence visible to other players. |
