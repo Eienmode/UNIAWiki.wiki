@@ -25,6 +25,8 @@ Unia client at a time.
 
 ![RPX activation window](images/rpx-activation.png)
 
+Prefer a visual walkthrough? See the [activation tutorial](Tutorial).
+
 ### RPX installer
 
 1. Close osu!.
@@ -38,6 +40,7 @@ Unia client at a time.
 | [Installation](Installation) | RPX installer, RPX Full, updating, uninstall |
 | [RPX Full](RPX) | One-file client, activation, updates |
 | [Activation and licence](Activation) | First launch, key storage, machine binding, expiry, renewal |
+| [Activation tutorial](Tutorial) | Copy machine ID, enter key, open RPX Unia!osu (GIF) |
 | [Features](Features) | What every option does |
 | [Troubleshooting](Troubleshooting) | Every error message and its fix |
 | [FAQ](FAQ) | Bans, refunds, machine binding, game updates |
